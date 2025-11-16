@@ -32,6 +32,8 @@ import '@ionic/react/css/palettes/dark.system.css';
 
 /* Theme variables */
 import './theme/variables.css';
+import LoginPage from './pages/Login';
+import DashboardPage from './pages/Dashboard';
 
 setupIonicReact();
 
@@ -39,11 +41,14 @@ const App: React.FC = () => (
   <IonApp>
     <IonReactRouter>
       <IonRouterOutlet>
-        <Route exact path="/home">
-          <Home />
+        <Route exact path="/Login">
+          <LoginPage />
+        </Route>
+        <Route exact path="/dashboard">
+          <DashboardPage />
         </Route>
         <Route exact path="/">
-          <Redirect to="/home" />
+          <LoginPage />
         </Route>
       </IonRouterOutlet>
     </IonReactRouter>
